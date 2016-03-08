@@ -14,7 +14,7 @@ lettuce is available in two major versions. The 3.x stream and the 4.x stream. B
 Following rules should give a guidance for the stream in which a particular change is done:
 
 **Changes affecting both streams**
-* <font color="red">New Redis commands (such as `HSTRLEN`)</font>
+* New Redis commands (such as ``HSTRLEN``)
 * Bugfixes
 
 **Changes for the 4.x stream only**
