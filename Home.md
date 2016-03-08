@@ -1,4 +1,21 @@
-## Quick navigation
+## Development Snapshot
+
+| Week        | Client Projects                                                  | Core Development                             |
+|-------------|------------------------------------------------------------------|----------------------------------------------|
+| 3/7 - 3/11  | Cargill: Standardize data/Infrastructure prep work (Mike, Sam)   | Corn model - use field boundries (Rick)      |
+|             | Cargill: Overfitting plan (Ryan)                                 | Gauntlet improvements (Eric)                 |
+|             | Cargill: Corn Phenology (Caitlin)                                | Hailstorm Intensity via Nexrad (Xander)      |
+|             | Syngenta unsupervised model research (Eddie)                     |                                              |
+|             | Gavilon (Mark Mathis, Tim)                                       |                                              |
+|             | Pioneer: First cut of cloud masks (Steven)                       |                                              |
+| 3/14 - 3/18 | Cargill: Machine Learning week (Ryan, Caitlin, Sam, Mike, Eddie) | Gauntlet improvments (Eric)                  |
+|             | Gavilon (Mark Mathis, Tim)                                       | TBD: Tim/Rick/Xander                         |
+|             | Pioneer: Finalize/evaluate cloud masks (Steven)                  |                                              |
+|             |                                                                  |                                              |
+| 3/21 - 3/25 | Cargill: Wrap-up/buffer (Ryan, Caitlin, Sam, Mike, Eddie)        | Market inspired error metric for corn (Eric) |
+|             | Gavilon (Mark Mathis)                                            | TBD: Tim/Rick/Xander                         |
+
+## Schedule Details
 
 | Sprint            | Tasks             | Roadmap          | 
 |:-----------------:|:-----------------:|:----------------:|
