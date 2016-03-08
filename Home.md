@@ -2,8 +2,8 @@
 
 | Sprint            | Tasks             | Roadmap          | 
 |---------------------|---------------------------------|--------------------|
-| [[assets/lightbulb-o_969696_64.png]] | [[https://cdn2.iconfinder.com/data/icons/devine-icons-part-2/128/Task.png]] | [[http://www.testshock.com/wp-content/uploads/2014/12/1418458732_icon-map-128.png]] | [[assets/book_969696_64.png]] |
-| [Current Schedule](http://www.google.com) | [Tasks](http://www.google.com)     | [Roadmap](http://www.google.com) | 
+| [[https://cdn4.iconfinder.com/data/icons/icony/512/run-128.png]] | [[https://cdn2.iconfinder.com/data/icons/devine-icons-part-2/128/Task.png]] | [[http://www.testshock.com/wp-content/uploads/2014/12/1418458732_icon-map-128.png]] | [[assets/book_969696_64.png]] |
+| [Current Schedule](https://docs.google.com/spreadsheets/d/1B6DMJRoIYeXT6CI8S3QqiL7nPSikIefB-pv-RQozo4Q/edit#gid=0) | [Tasks](http://www.google.com)     | [Roadmap](http://www.google.com) | 
 | What are people working on?  What's going out this sprint? | Let's use Github/Ergo for task tracking. | Roadmaps come and go - see the most recent one here. |
 
 ## Client Projects
