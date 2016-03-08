@@ -1,3 +1,5 @@
+
+***
 ## Quick navigation
 
 | Overview            | Getting started             | Downloads          | Technical Documentation              |
@@ -14,7 +16,7 @@ lettuce is available in two major versions. The 3.x stream and the 4.x stream. B
 Following rules should give a guidance for the stream in which a particular change is done:
 
 **Changes affecting both streams**
-* New Redis commands (such as ``HSTRLEN``)
+* New Redis commands (such as ``HSTRLEN``)![green dot](https://support.apple.com/library/APPLE/APPLECARE_ALLGEOS/Product_Help/en_US/PUBLIC_USERS/PP452/IL_OnlineGreenDot.png)
 * Bugfixes
 
 **Changes for the 4.x stream only**
