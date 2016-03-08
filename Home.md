@@ -1,14 +1,10 @@
 ## Client Projects
 
-**In Progress**
-* Cargill
-* Gavilon
-* Pioneer
+| In Progress | On Deck/Signed | Unsigned    |
+|-------------|----------------|-------------|
+| Cargill     | ADM-CRS        | Bungee      |
+| Gavilon     |                | Hudson      |
+| Pioneer     |                | Syngenta    |
+|             |                | Cargill-GIS |
 
-**On Deck/Signed**
-* ADM-CRS
-
-**Unsigned**  
-* Syngenta
-
-**Archive**
+[[Client Project Archive|client-project-archive]] 
