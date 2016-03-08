@@ -1,3 +1,11 @@
+## Quick navigation
+
+| Sprint            | Tasks             | Roadmap          | 
+|---------------------|---------------------------------|--------------------|
+| [[assets/lightbulb-o_969696_64.png]] | [[https://cdn2.iconfinder.com/data/icons/devine-icons-part-2/128/Task.png]] | [[assets/cloud-download_969696_64.png]] | [[assets/book_969696_64.png]] |
+| [[Current Schedule](http://www.google.com) | [Tasks](http://www.google.com)     | [Roadmap](http://www.google.com) | 
+| What are people working on?  What's going out this sprint? | Let's use Github/Ergo for task tracking. | Roadmaps come and go - see the most recent one here. |
+
 ## Client Projects
 
 | In Progress | On Deck/Signed | Unsigned    |
