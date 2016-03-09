@@ -14,6 +14,7 @@
 |             | Syngenta unsupervised model research (Eddie)                     |                                              |
 |             | Gavilon (Mark Mathis, Tim)                                       |                                              |
 |             | Pioneer: First cut of cloud masks (Steven)                       |                                              |
+|             |                                                                  |                                              |
 | 3/14 - 3/18 | Cargill: Machine Learning week (Ryan, Caitlin, Sam, Mike, Eddie) | Gauntlet improvments (Eric)                  |
 |             | Gavilon (Mark Mathis, Tim)                                       | TBD: Tim/Rick/Xander                         |
 |             | Pioneer: Finalize/evaluate cloud masks (Steven)                  |                                              |
