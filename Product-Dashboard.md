@@ -1,5 +1,3 @@
-## Schedule Details
-
 | Sprint            | Tasks             | Roadmap          | 
 |:-----------------:|:-----------------:|:----------------:|
 | [[https://image.freepik.com/free-icon/runer-silhouette-running-fast_318-70992.png]] | [[https://cdn2.iconfinder.com/data/icons/devine-icons-part-2/128/Task.png]] | [[http://www.testshock.com/wp-content/uploads/2014/12/1418458732_icon-map-128.png]] | [[assets/book_969696_64.png]] |
