@@ -27,8 +27,8 @@
 | In Progress | On Deck/Signed | Pending Contract    |
 |-------------|----------------|-------------|
 | Cargill - [tech spec](https://docs.google.com/document/d/1H0MDUb2i9avmf4qJzKkB318q59dTHY5MJoRk2-G7wNw/edit#)     | ADM-CRS        | Bungee      |
-| Gavilon     |                | Hudson      |
-| Pioneer     |                | Syngenta    |
+| Gavilon - [[project page|gavilon-project-page]]    |                | Hudson      |
+| Pioneer - [tech spec](https://www.dropbox.com/s/wu18hsmkol5n6ht/pioneer_techspec_160301.md?dl=0)     |                | Syngenta - [tech spec](https://docs.google.com/a/descarteslabs.com/document/d/1WO-mbHwbbUC6hDyKmB8-sLyz8wk1e1nazyWPwrKb86g/edit?usp=sharing)    |
 |             |                | Cargill-GIS |
 
 [[Client Project Archive|client-project-archive]] 
