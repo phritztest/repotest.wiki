@@ -4,23 +4,14 @@
 | [Current Schedule](https://docs.google.com/spreadsheets/d/1B6DMJRoIYeXT6CI8S3QqiL7nPSikIefB-pv-RQozo4Q/edit#gid=0) | [Tasks](http://www.google.com)     | [Roadmap](https://www.dropbox.com/s/mu65k9h9te3wsf9/DRAFT%20Product%20Roadmap%202016-03.pptx?dl=0) | 
 | What are people working on?  What's going out this sprint? | Let's use Github/Ergo for task tracking. | Roadmaps come and go - see the most recent one here. |
 
-## Development Snapshot
+## Project Highlights for 3/7 - 3/11
 
-| Week        | Client Projects                                                  | Core Development                             |
-|-------------|------------------------------------------------------------------|----------------------------------------------|
-| 3/7 - 3/11  | Cargill: Standardize data/Infrastructure prep work (Mike, Sam)   | Corn model - use field boundries (Rick)      |
-|             | Cargill: Overfitting plan (Ryan)                                 | Gauntlet improvements (Eric)                 |
-|             | Cargill: Corn Phenology (Caitlin)                                | Hailstorm Intensity via Nexrad (Xander)      |
-|             | Syngenta unsupervised model research (Eddie)                     |                                              |
-|             | Gavilon (Mark Mathis, Tim)                                       |                                              |
-|             | Pioneer: First cut of cloud masks (Steven)                       |                                              |
-|             |                                                                  |                                              |
-| 3/14 - 3/18 | Cargill: Machine Learning week (Ryan, Caitlin, Sam, Mike, Eddie) | Gauntlet improvments (Eric)                  |
-|             | Gavilon (Mark Mathis, Tim)                                       | TBD: Tim/Rick/Xander                         |
-|             | Pioneer: Finalize/evaluate cloud masks (Steven)                  |                                              |
-|             |                                                                  |                                              |
-| 3/21 - 3/25 | Cargill: Wrap-up/buffer (Ryan, Caitlin, Sam, Mike, Eddie)        | Market inspired error metric for corn (Eric) |
-|             | Gavilon (Mark Mathis)                                            | TBD: Tim/Rick/Xander                         |
+| Client Projects                                               | Core Development                            |
+|---------------------------------------------------------------|---------------------------------------------|
+| Cargill: Data and other prep work. (Mike, Sam, Ryan, Caitlin) | Corn model - use field boundries (Rick)     |
+| Syngenta unsupervised model research (Eddie)                  | Gauntlet improvements for ML testing (Eric) |
+| Gavilon (Mark Mathis, Tim)                                    | Hailstorm Intensity via Nexrad (Xander)     |
+| Pioneer: First cut of cloud masks. (Steven)                   |                                             |   
 
 ## Client Projects
 ### In Development  
