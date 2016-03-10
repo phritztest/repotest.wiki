@@ -23,7 +23,9 @@
 |             | Gavilon (Mark Mathis)                                            | TBD: Tim/Rick/Xander                         |
 
 ## Client Projects
-### In Development   
+### In Development  
+Projects are either currently underway or ready for developers to begin.
+ 
 | Client Project | Tech Spec                                                                                     | Description                                                                                                                                      |
 |----------------|-----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | Cargill        | [done](https://docs.google.com/document/d/1H0MDUb2i9avmf4qJzKkB318q59dTHY5MJoRk2-G7wNw/edit#) | Evaluation of our US corn model versus variations that incorporate proprietary data from Cargill.                                                |
@@ -31,6 +33,7 @@
 | Pioneer        | [done](https://www.dropbox.com/s/wu18hsmkol5n6ht/pioneer_techspec_160301.md?dl=0)             | Delivery of processed imagery and cloud masks to enable Pioneer to develop farmer-facing precision ag solutions.                                 |   
 
 ###Needs Discovery   
+These projects are pending contract or scoping.  No development work has begun.
 
 | Client Project | Tech Spec                                                                                                                    | Description                                                                                                                                        |
 |----------------|------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
