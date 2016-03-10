@@ -8,7 +8,7 @@
 
 | Client Projects                                               | Core Development                            |
 |---------------------------------------------------------------|---------------------------------------------|
-| Cargill: Data and other prep work. (Mike, Sam, Ryan, Caitlin) | Corn model - use field boundries (Rick)     |
+| Cargill: Data and other prep work. (Mike, Sam, Ryan, Caitlin) | Corn model - use field boundaries (Rick)     |
 | Syngenta unsupervised model research (Eddie)                  | NASS forecast dataset (Eric) |
 | Gavilon (Mark Mathis, Tim)                                    | Hailstorm Intensity via Nexrad (Xander)     |
 | Pioneer: First cut of cloud masks. (Steven)                   |                                             |   
